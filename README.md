@@ -8,7 +8,7 @@ In-game field tome mod menu (`F1` / gamepad `L3 + R3`, EN / RU) and a clean Chea
 
 - **Free Cheat Engine Table (`.CT` v1.0, EN + RU):** see [GitHub Releases](https://github.com/neoru-droid/tainted-grail-foa-mod-ru/releases)
 - **Flagship Mod Menu "Avalon Chronicle" (`v1.0`):** early access on [Boosty](https://boosty.to/cd_tixo) (opens here for everyone automatically after 14 days)
-- **Game page, screenshots & video demo:** [neoru-droid.github.io/en/games/tainted-grail-foa/](https://neoru-droid.github.io/en/games/tainted-grail-foa/)
+- **Game page, screenshots & video demo:** [neoru-droid.com/en/games/tainted-grail-foa/](https://neoru-droid.com/en/games/tainted-grail-foa/)
 
 ## Mod Menu Features ("Avalon Chronicle")
 
@@ -37,7 +37,7 @@ In-game field tome mod menu (`F1` / gamepad `L3 + R3`, EN / RU) and a clean Chea
 
 - **Бесплатная таблица `.CT` v1.0 (RU + EN):** на странице [GitHub Releases](https://github.com/neoru-droid/tainted-grail-foa-mod-ru/releases)
 - **Флагманское мод-меню «Хроника Авалона» v1.0:** ранний доступ на [Boosty](https://boosty.to/cd_tixo) (через 14 дней автоматически откроется здесь для всех)
-- **Страница игры, скриншоты и видео-демо:** [neoru-droid.github.io/games/tainted-grail-foa/](https://neoru-droid.github.io/games/tainted-grail-foa/)
+- **Страница игры, скриншоты и видео-демо:** [neoru-droid.com/games/tainted-grail-foa/](https://neoru-droid.com/games/tainted-grail-foa/)
 
 ## Возможности мод-меню «Хроника Авалона»
 
